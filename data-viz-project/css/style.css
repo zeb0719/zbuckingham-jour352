@@ -336,34 +336,6 @@ h1, h2, h3, .story-pullquote p {
   color: #121212;
 }
 
-/* =========================================
-   Footer & Responsive Tweaks
-   ========================================= */
-.site-footer {
-  background-color: var(--bg-surface);
-  border-top: 1px solid var(--border-subtle);
-  color: var(--text-secondary);
-  font-size: 0.92rem;
-}
-
-/* Toggle button styling (visible on mobile/tablet only via d-lg-none) */
-.btn-penny-toggle {
-  background-color: var(--bg-elevated);
-  color: var(--accent-ochre);
-  border: 1px solid var(--accent-ochre);
-  border-radius: 4px;
-  width: 26px;
-  height: 26px;
-  line-height: 1;
-  font-weight: 700;
-  font-size: 1rem;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  padding: 0;
-}
-
 /* Mobile Pop-Up Minimize/Expand Button */
 .btn-penny-toggle {
   background-color: var(--bg-elevated);

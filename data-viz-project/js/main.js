@@ -71,12 +71,12 @@ function syncPennyWithScroll() {
 window.addEventListener("scroll", syncPennyWithScroll, { passive: true });
 window.addEventListener("load", syncPennyWithScroll);
 syncPennyWithScroll();
+
 // Mobile Pop-Up Minimize / Expand Toggle
 const pennyCard = document.getElementById("penny-card");
 const pennyToggle = document.getElementById("penny-toggle");
 
 if (pennyCard && pennyToggle) {
-  // Start collapsed as a compact pill on mobile screens so it doesn't cover the hero
   if (window.innerWidth < 992) {
     pennyCard.classList.add("is-collapsed");
     pennyToggle.textContent = "+";
