@@ -208,12 +208,30 @@
       <aside class="col-12 col-lg-4 sidebar-column">
         <div class="sticky-sidebar">
 
+        
           <!-- Interactive Penny Narrator Box -->
-          <div class="penny-card" aria-live="polite">
+          <div id="penny-card" class="penny-card" aria-live="polite">
             <div class="d-flex align-items-center justify-content-between mb-2">
               <span class="penny-badge">PENNY'S INSIGHT</span>
-              <span id="penny-counter" class="penny-step">1 / 4</span>
+              <div class="d-flex align-items-center gap-2">
+                <span id="penny-counter" class="penny-step">1 / 4</span>
+                <button type="button" id="penny-toggle" class="btn-penny-toggle d-lg-none" aria-expanded="true" aria-label="Minimize Penny's Insight">−</button>
+              </div>
             </div>
+
+            <div id="penny-body" class="penny-card-body">
+              <h3 id="penny-topic" class="penny-card-title">My Scales!</h3>
+              <p id="penny-text" class="penny-card-text">Did you know Pangolins are the only mammals in the world fully covered by scales? My scales are made of Keratin, just like your hair and nails!</p>
+
+              <div class="d-flex align-items-center justify-content-between mt-3 pt-2 border-top border-secondary">
+                <div class="btn-group-custom">
+                  <button type="button" id="penny-prev" class="btn-penny" aria-label="Previous insight">← Prev</button>
+                  <button type="button" id="penny-next" class="btn-penny" aria-label="Next insight">Next →</button>
+                </div>
+                <img src="images/pangolin-avatar.png" alt="Penny the Pangolin narrator" class="penny-card-avatar">
+              </div>
+            </div>
+          </div>
 
             <h3 id="penny-topic" class="penny-card-title">My Scales!</h3>
             <p id="penny-text" class="penny-card-text">Did you know Pangolins are the only mammals in the world fully covered by scales? My scales are made of Keratin, just like your hair and nails!</p>

@@ -71,3 +71,23 @@ function syncPennyWithScroll() {
 window.addEventListener("scroll", syncPennyWithScroll, { passive: true });
 window.addEventListener("load", syncPennyWithScroll);
 syncPennyWithScroll();
+// Mobile Pop-Up Minimize / Expand Toggle
+const pennyCard = document.getElementById("penny-card");
+const pennyToggle = document.getElementById("penny-toggle");
+
+if (pennyCard && pennyToggle) {
+  // Start collapsed as a compact pill on mobile screens so it doesn't cover the hero
+  if (window.innerWidth < 992) {
+    pennyCard.classList.add("is-collapsed");
+    pennyToggle.textContent = "+";
+    pennyToggle.setAttribute("aria-expanded", "false");
+    pennyToggle.setAttribute("aria-label", "Expand Penny's Insight");
+  }
+
+  pennyToggle.addEventListener("click", () => {
+    const collapsed = pennyCard.classList.toggle("is-collapsed");
+    pennyToggle.textContent = collapsed ? "+" : "\u2212";
+    pennyToggle.setAttribute("aria-expanded", String(!collapsed));
+    pennyToggle.setAttribute("aria-label", collapsed ? "Expand Penny's Insight" : "Minimize Penny's Insight");
+  });
+}

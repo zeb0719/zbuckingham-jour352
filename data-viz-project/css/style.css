@@ -346,12 +346,116 @@ h1, h2, h3, .story-pullquote p {
   font-size: 0.92rem;
 }
 
+/* Toggle button styling (visible on mobile/tablet only via d-lg-none) */
+.btn-penny-toggle {
+  background-color: var(--bg-elevated);
+  color: var(--accent-ochre);
+  border: 1px solid var(--accent-ochre);
+  border-radius: 4px;
+  width: 26px;
+  height: 26px;
+  line-height: 1;
+  font-weight: 700;
+  font-size: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* =========================================
+   Footer & Responsive Tweaks
+   ========================================= */
+.site-footer {
+  background-color: var(--bg-surface);
+  border-top: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+}
+
 @media (max-width: 991.98px) {
+  /* Floating pop-up card anchored at bottom-right on mobile/tablet */
   .sticky-sidebar {
-    position: static;
+    position: fixed;
+    bottom: 0.85rem;
+    right: 0.85rem;
+    left: 0.85rem;
+    top: auto;
+    z-index: 1030;
+    max-width: 420px;
+    margin-left: auto;
+  }
+
+  .penny-card {
+    padding: 0.8rem 1rem;
+    background-color: rgba(29, 29, 29, 0.96);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.75);
+  }
+
+  /* Collapsed pill state on mobile */
+  .penny-card.is-collapsed {
+    width: fit-content;
+    margin-left: auto;
+    padding: 0.55rem 0.85rem;
+  }
+
+  .penny-card.is-collapsed .penny-card-body {
+    display: none;
+  }
+
+  .penny-card.is-collapsed .mb-2 {
+    margin-bottom: 0 !important;
+  }
+
+  .penny-card-title {
+    font-size: 1.1rem;
+  }
+
+  .penny-card-text {
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+
+  .penny-card-avatar {
+    width: 68px;
   }
 
   .hero-penny {
     max-width: 100%;
+    margin-bottom: 1.75rem;
+  }
+
+  /* Add bottom padding so footer isn't covered by floating Penny pill */
+  .site-footer {
+    padding-bottom: 5rem !important;
+  }
+}
+
+@media (max-width: 767.98px) {
+  /* Prevent horizontal hero photo from cropping off the pangolin on portrait phones */
+  .hero-topper {
+    min-height: auto;
+  }
+
+  .hero-bg {
+    object-position: 38% center;
+  }
+
+  .hero-photo-credit {
+    bottom: 0.5rem;
+    left: 0.75rem;
+    font-size: 0.68rem;
+    padding: 0.2rem 0.5rem;
+  }
+
+  .penny-hero-img {
+    width: 85px;
+  }
+
+  .penny-speech-bubble {
+    font-size: 0.82rem;
+    padding: 0.55rem 0.7rem;
   }
 }
