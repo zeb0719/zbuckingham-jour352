@@ -382,16 +382,18 @@ h1, h2, h3, .story-pullquote p {
     right: 0.85rem;
     left: 0.85rem;
     top: auto;
-    z-index: 1030;
+    z-index: 1050;
     max-width: 420px;
     margin-left: auto;
   }
 
   .penny-card {
-    padding: 0.8rem 1rem;
-    background-color: rgba(29, 29, 29, 0.96);
-    backdrop-filter: blur(8px);
-    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.75);
+    background-color: #1d1d1d !important;
+    border: 2px solid var(--accent-ochre);
+    border-radius: var(--radius-md);
+    padding: 0.85rem 1rem;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.92);
+    opacity: 1;
   }
 
   /* Collapsed pill state on mobile */
@@ -430,32 +432,5 @@ h1, h2, h3, .story-pullquote p {
   /* Add bottom padding so footer isn't covered by floating Penny pill */
   .site-footer {
     padding-bottom: 5rem !important;
-  }
-}
-
-@media (max-width: 767.98px) {
-  /* Prevent horizontal hero photo from cropping off the pangolin on portrait phones */
-  .hero-topper {
-    min-height: auto;
-  }
-
-  .hero-bg {
-    object-position: 38% center;
-  }
-
-  .hero-photo-credit {
-    bottom: 0.5rem;
-    left: 0.75rem;
-    font-size: 0.68rem;
-    padding: 0.2rem 0.5rem;
-  }
-
-  .penny-hero-img {
-    width: 85px;
-  }
-
-  .penny-speech-bubble {
-    font-size: 0.82rem;
-    padding: 0.55rem 0.7rem;
   }
 }
